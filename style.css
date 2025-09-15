@@ -1,0 +1,10 @@
+body {
+  background-color: black;
+}
+
+h1 {
+  color: red;
+  font-family: Arial, sans-serif;
+  margin: auto;
+  padding: 0;
+}
